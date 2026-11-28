@@ -24,3 +24,17 @@
 在 RushB、BUFF 开发中使用 Codex。AI 辅助开发过程与产品运行时 AI 能力分别说明；尚未将计划中的多 Agent 开发写成已完成经历。
 
 <!-- portfolio-projects:end -->
+
+<!-- algorithms-portfolio:start -->
+## Algorithms and coursework
+
+| Project | Evidence |
+| --- | --- |
+| [NumPy Neural Network](https://github.com/JasonWei421/NumPy-Neural-Network) | Manual backward, numerical gradients, corrected GELU, SGD/Adam |
+| [CLIP Multilabel Classification](https://github.com/JasonWei421/CLIP-Multilabel-Classification) | Frozen image/text features, classifier heads, macro/micro F1, checkpoint inference |
+| [Noisy Label Learning](https://github.com/JasonWei421/Noisy-Label-Learning) | Transition correction, temperature calibration, SCE, fold preprocessing |
+| [Computer Vision Experiments](https://github.com/JasonWei421/Computer-Vision-Experiments) | Denoising, time-budget classification, VOC conversion and error analysis |
+| [Economic Indicators PCA](https://github.com/JasonWei421/Economic-Indicators-PCA) | Personal PCA visualization contribution and a portable analysis baseline |
+
+These repositories preserve team coursework context and distinguish historical results from new Codex-assisted fixes and release checks. Full datasets and weights are excluded.
+<!-- algorithms-portfolio:end -->
